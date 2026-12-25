@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- اسم التبويب في المتصفح -->
+  <title>GameZone | Home</title>
+  <!-- ربط ملف الالوان والتنسيق -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- رأس الصفحة: الشعار واسم المتجر. لتغيير الشعار غيري اسم الصورة في src -->
+  <header>
+    <img src="images/logo.svg" alt="GameZone logo" width="60" height="60">
+    <h1>GameZone</h1>
+  </header>
+
+  <!-- القائمة: href هو المكان اللي يروح له الرابط، والكلمة بعده هي اللي تظهر -->
+  <nav>
+    <ul>
+      <li><a href="#faqs">FAQs</a></li>
+      <li><a href="#catalog">Game Catalog</a></li>
+      <li><a href="#enquiry">Enquiry Form</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- خانة البحث (شغلها في ملف js/search.js) -->
+    <form class="search" id="searchForm">
+      <label for="search" class="hidden">Search games</label>
+      <input type="search" id="search" placeholder="Search games...">
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- صورة البانر: غيري الصورة من src -->
+    <img class="banner" src="images/banner.svg" alt="GameZone latest games banner">
+
+    <!-- قائمة الالعاب: كل article لعبة وحدة. h3 الاسم، و p النوع والجهاز والسعر -->
+    <section id="catalog">
+      <h2>Game Catalog</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/game1.svg" alt="Cover of Sky Quest">
+          <h3>Sky Quest</h3>
+          <p>Adventure - PS5 - 199 SAR</p>
+          <a class="button" href="game.php">View Details</a>
+        </article>
+        <article class="card">
+          <img src="images/game2.svg" alt="Cover of Speed Racer">
+          <h3>Speed Racer</h3>
+          <p>Racing - Xbox - 149 SAR</p>
+          <a class="button" href="game.php">View Details</a>
+        </article>
+        <article class="card">
+          <img src="images/game3.svg" alt="Cover of Puzzle World">
+          <h3>Puzzle World</h3>
+          <p>Puzzle - PC - 79 SAR</p>
+          <a class="button" href="game.php">View Details</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- الاسئلة المتكررة: h3 السؤال، و p الجواب -->
+    <section id="faqs" class="box">
+      <h2>FAQs</h2>
+      <h3>Do you sell digital games?</h3>
+      <p>Yes, we sell both digital and physical games.</p>
+      <h3>How can I order?</h3>
+      <p>Open a game page and fill in the order form.</p>
+    </section>
+
+    <!-- فورم الاستفسار: required يعني الخانة اجبارية. حاليا ما يحفظ البيانات -->
+    <section id="enquiry" class="box">
+      <h2>Enquiry Form</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- اسفل الصفحة: الايميل وروابط التواصل. غيري الرابط داخل href -->
+  <footer id="contact">
+    <p>Contact us: <a href="mailto:info@gamezone.example">info@gamezone.example</a></p>
+    <p>
+      <a href="https://discord.com/">Discord</a> |
+      <a href="https://www.instagram.com/">Instagram</a> |
+      <a href="https://x.com/">X</a>
+    </p>
+  </footer>
+
+  <!-- ربط ملف البحث -->
+  <script src="js/search.js"></script>
+</body>
+</html>

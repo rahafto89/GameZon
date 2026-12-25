@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- العنصر الرئيسي: game هو اسم اللعبة -->
+<customers game="Sky Quest">
+  <!-- الايميل هو المعرف ولا يتكرر -->
+  <customer email="aisha.noor@example.com">
+    <!-- الاسم والجوال -->
+    <name>Aisha Noor</name>
+    <phone>0000000001</phone>
+  </customer>
+  <!-- عميل ثاني -->
+  <customer email="mona.ali@example.com">
+    <name>Mona Ali</name>
+    <phone>0000000002</phone>
+  </customer>
+</customers>
